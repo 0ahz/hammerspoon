@@ -1,0 +1,5 @@
+hs.hotkey.bind({"rCmd", "rOption"}, "W", function()
+    local output, status = hs.execute("warm300", true)
+    print(output)
+    hs.alert.show("execute warm300")
+end)
